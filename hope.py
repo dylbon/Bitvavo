@@ -23,7 +23,7 @@ SYMBOL_MAP = {
     'LUNA2': 'LUNA',     # Bitvavo LUNA2 is Terra 2.0 (Binance LUNA)
     'DRIFT': 'BTTX',       # Bitvavo BTT is BitTorrent (Binance BTTC)
     'FUN': 'FUNTOKEN',   # To skip Binance's mismatched FUN
-    'CAT': 'CATX',        # HNT mapping
+    'FUEL': 'CARX',        # HNT mapping
     'UP': 'SUPERFORM',   # Bitvavo UP is Superform on MEXC
     'BEAM': 'BEAMX'     # Bitvavo XION → Verona on MEXC/Binance
 }
